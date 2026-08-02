@@ -1,0 +1,21 @@
+{
+    "camera": {
+        "image_topic": "/camera/camera/color/image_raw",
+        "info_topic": "/camera/camera/color/camera_info"
+    },
+    "tag_settings": {
+        "dictionary_type": "DICT_5X5_250",
+        "marker_length_mm": 48.5,
+        "target_marker_id": [0, 1, 2, 3],
+        "is_board": true,
+        "board_config": {
+            "grid_width": 2,
+            "grid_height": 2,
+            "marker_separation_mm": 10.0
+        }
+    },
+    "test_settings": {
+        "target_frames": 200,
+        "output_dir": "./test_results"
+    }
+}

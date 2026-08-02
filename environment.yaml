@@ -1,0 +1,11 @@
+name: aruco_test_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - matplotlib
+  - pip
+  - pip:
+    - opencv-contrib-python==4.8.0.76
